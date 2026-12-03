@@ -1,0 +1,28 @@
+{
+  "games": [
+    {
+      "id": "hairtrigger",
+      "name": "HAIRTRIGGER",
+      "tagline": "Fast first-person shooter for mobile.",
+      "repo": "TheFallenStarGG/HAIRTRIGGER",
+      "package": "com.fpsstart.game",
+      "color": "#FFB020"
+    },
+    {
+      "id": "forgeline",
+      "name": "FORGELINE",
+      "tagline": "Gather, craft and automate a factory.",
+      "repo": "TheFallenStarGG/FORGELINE",
+      "package": "com.fpsstart.forgeline",
+      "color": "#4FC3F7"
+    },
+    {
+      "id": "hollowtide",
+      "name": "HOLLOWTIDE",
+      "tagline": "Night, fog and one lantern.",
+      "repo": "TheFallenStarGG/HOLLOWTIDE",
+      "package": "com.thefallenstar.hollowtide",
+      "color": "#9B7BFF"
+    }
+  ]
+}
