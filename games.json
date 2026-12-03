@@ -23,6 +23,16 @@
       "repo": "TheFallenStarGG/HOLLOWTIDE",
       "package": "com.thefallenstar.hollowtide",
       "color": "#9B7BFF"
+    },
+    {
+      "id": "rifthorizon",
+      "name": "RIFT HORIZON",
+      "tagline": "Sci-fi multiplayer shooter.",
+      "repo": "TheFallenStarGG/Rift-Horizon",
+      "package": "gg.thefallenstar.rifthorizon",
+      "color": "#38E1C4",
+      "asset": "android",
+      "icon": "favicon.png"
     }
   ]
 }
