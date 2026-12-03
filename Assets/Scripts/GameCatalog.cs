@@ -12,6 +12,7 @@ public class GameDef
     public string package;
     public string color;
     public string asset;
+    public string icon;
 }
 
 [Serializable]
