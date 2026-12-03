@@ -784,7 +784,7 @@ public class LauncherApp : MonoBehaviour
         catch (Exception) { }
 
         byte[] bytes = null;
-        using (var req = UnityWebRequest.Get("https://raw.githubusercontent.com/" + e.def.repo + "/HEAD/icon.png"))
+        using (var req = UnityWebRequest.Get("https://raw.githubusercontent.com/" + e.def.repo + "/HEAD/" + (string.IsNullOrEmpty(e.def.icon) ? "icon.png" : e.def.icon)))
         {
             req.timeout = 20;
             yield return req.SendWebRequest();
